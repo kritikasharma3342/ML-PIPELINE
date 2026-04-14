@@ -26,3 +26,6 @@ import matplotlib.pyplot as plt
 
 df['Purchased'].value_counts().plot(kind='bar')
 plt.show()
+
+# Create new feature
+df['Age_Salary_Ratio'] = df['Age'] / df['Salary']
