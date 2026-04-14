@@ -15,3 +15,5 @@ df = pd.DataFrame(data)
 print(df.head())
 print(df.info())
 print(df.describe())
+
+df['Salary'] = df['Salary'].fillna(df['Salary'].median())
