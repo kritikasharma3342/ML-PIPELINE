@@ -21,3 +21,8 @@ df.loc[0:5, 'Age'] = np.nan
 
 # Handle missing values
 df['Age'] = df['Age'].fillna(df['Age'].mean())
+
+import matplotlib.pyplot as plt
+
+df['Purchased'].value_counts().plot(kind='bar')
+plt.show()
