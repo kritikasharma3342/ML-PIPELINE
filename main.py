@@ -15,3 +15,9 @@ df = pd.DataFrame(data)
 print(df.head())
 print(df.info())
 print(df.describe())
+
+# Add some missing values artificially
+df.loc[0:5, 'Age'] = np.nan
+
+# Handle missing values
+df['Age'] = df['Age'].fillna(df['Age'].mean())
