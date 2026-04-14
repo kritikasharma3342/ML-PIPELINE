@@ -40,3 +40,6 @@ from sklearn.ensemble import RandomForestClassifier
 model = RandomForestClassifier()
 model.fit(X_train, y_train)
 
+from sklearn.metrics import accuracy_score
+print("Accuracy:", accuracy_score(y_test, model.predict(X_test)))
+
