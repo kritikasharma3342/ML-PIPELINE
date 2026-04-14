@@ -17,3 +17,6 @@ print(df.info())
 print(df.describe())
 
 df['Salary'] = df['Salary'].fillna(df['Salary'].median())
+import matplotlib.pyplot as plt
+df['Age'].hist()
+plt.show()
