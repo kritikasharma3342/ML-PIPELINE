@@ -20,3 +20,5 @@ df['Salary'] = df['Salary'].fillna(df['Salary'].median())
 import matplotlib.pyplot as plt
 df['Age'].hist()
 plt.show()
+
+df['High_Salary'] = (df['Salary'] > 50000).astype(int)
